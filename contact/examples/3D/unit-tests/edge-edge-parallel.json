@@ -51,6 +51,11 @@
             "file_name": "edge-edge-parallel.pvd"
         }
     },
+    "solver": {
+        "nonlinear": {
+            "iterations_per_strategy": 2
+        }
+    },
     "tests": {
         "err_h1": 0.10594430323555176,
         "err_h1_semi": 0.015071047740691599,
