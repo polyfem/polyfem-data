@@ -94,7 +94,8 @@
     },
     "nonlinear": {
       "first_grad_norm_tol": 1e-14,
-      "grad_norm_tol": 1e-07
+      "grad_norm_tol": 1e-07,
+      "iterations_per_strategy": 6
     }
   },
   "space": {
