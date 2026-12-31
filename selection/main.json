@@ -20,7 +20,10 @@
         ]
     },
     "geometry": {
-        "mesh": "../contact/meshes/3D/creatures/alien.msh"
+        "mesh": "../contact/meshes/3D/creatures/alien.msh",
+        "surface_selection": {
+            "threshold": 0.05
+        }
     },
     "materials": {
         "E": 20000,
@@ -56,12 +59,12 @@
         }
     },
     "tests": {
-        "err_h1": 0.0,
-        "err_h1_semi": 0.0,
-        "err_l2": 0.0,
-        "err_linf": 0.0,
-        "err_linf_grad": 0.0,
-        "err_lp": 0.0,
+        "err_h1": 0.29475233634838893,
+        "err_h1_semi": 0.26299114238315136,
+        "err_l2": 0.1330962013388767,
+        "err_linf": 0.22184127275013488,
+        "err_linf_grad": 0.6752204998266902,
+        "err_lp": 0.15788840287891107,
         "margin": 0.00001,
         "time_steps": "static"
     }

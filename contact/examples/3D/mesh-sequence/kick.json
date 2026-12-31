@@ -13,9 +13,9 @@
             "transformation": {
                 "scale": 0.15,
                 "translation": [
-                    0.9,
-                    1.25,
-                    1.8
+                    0.61,
+                    1.19,
+                    0.23
                 ]
             }
         },
@@ -33,14 +33,14 @@
         "type": "NeoHookean"
     },
     "tests": {
-        "err_h1": 0.0,
-        "err_h1_semi": 0.0,
-        "err_l2": 0.0,
-        "err_linf": 0.0,
-        "err_linf_grad": 0.0,
-        "err_lp": 0.0,
+        "err_h1": 0.007941451983850356,
+        "err_h1_semi": 0.0077905983136118025,
+        "err_l2": 0.0015405315731103042,
+        "err_linf": 0.031237036306348335,
+        "err_linf_grad": 0.20526744194768898,
+        "err_lp": 0.013491142833827671,
         "margin": 0.00001,
-        "time_steps": 1
+        "time_steps": 3
     },
     "time": {
         "dt": 0.02,

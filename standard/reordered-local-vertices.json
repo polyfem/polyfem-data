@@ -10,7 +10,7 @@
         "dirichlet_boundary": [
             {
                 "id": 1,
-                "value": 0
+                "value": "x+2*y+3*z"
             }
         ]
     },
@@ -29,12 +29,12 @@
         }
     },
     "tests": {
-        "err_h1": 0.0,
-        "err_h1_semi": 0.0,
-        "err_l2": 0.0,
-        "err_linf": 0.0,
-        "err_linf_grad": 0.0,
-        "err_lp": 0.0,
+        "err_h1": 1.6457014715109581,
+        "err_h1_semi": 1.5275252316519465,
+        "err_l2": 0.6123724356957945,
+        "err_linf": 1.5,
+        "err_linf_grad": 3.7416573867739413,
+        "err_lp": 1.1990087508246605,
         "margin": 1e-05,
         "time_steps": "static"
     }
