@@ -1,12 +1,13 @@
 {
     "common": "../../common.json",
     "tests": {
-        "err_h1": 0.0,
-        "err_h1_semi": 0.0,
-        "err_l2": 0.0,
-        "err_linf": 0.0,
-        "err_linf_grad": 0.0,
-        "err_lp": 0.0
+        "err_h1": 0.013956503845624411,
+        "err_h1_semi": 0.01394124088716994,
+        "err_l2": 0.0006525351475821428,
+        "err_linf": 0.03317631141076686,
+        "err_linf_grad": 0.8191975519582512,
+        "err_lp": 0.010634719153002173,
+        "time_steps": 10
     },
     "geometry": [
         {

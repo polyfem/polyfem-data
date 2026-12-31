@@ -49,7 +49,7 @@
             "dhat_a": 0.03,
             "dhat_p": 0.02,
             "adhesion_enabled": true,
-            "adhesion_strength": 0.01,
+            "adhesion_strength": 9,
             "tangential_adhesion_coefficient": 0.3
         }
     },
@@ -78,12 +78,12 @@
         }
     },
     "tests": {
-        "err_h1": 0.3063849932755,
-        "err_h1_semi": 0.22741206628376887,
-        "err_l2": 0.20531808545029567,
-        "err_linf": 0.2969030944042261,
-        "err_linf_grad": 0.2969030944042261,
-        "err_lp": 0.22851474803484242,
+        "err_h1": 0.3005495423988667,
+        "err_h1_semi": 0.23547792307143428,
+        "err_l2": 0.18676234947690032,
+        "err_linf": 0.2825897925412107,
+        "err_linf_grad": 0.7124008160424351,
+        "err_lp": 0.21200038691846335,
         "time_steps": 5
     },
     "output": {
